@@ -1,0 +1,6 @@
+models/*
+!models/.gitkeep
+.env
+*.log
+__pycache__/
+.claude/

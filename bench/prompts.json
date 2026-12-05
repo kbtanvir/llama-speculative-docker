@@ -1,0 +1,5 @@
+[
+  "Write a detailed Python implementation of a binary search tree with insert, delete, search, and traversal methods. Include docstrings and example usage.",
+  "Explain how a database index speeds up a query, and when it can make performance worse.",
+  "Write a SQL schema for a library system with books, members and loans, then three useful queries against it."
+]
